@@ -1,0 +1,25 @@
+{
+  "name": "Simulador ESSUNA CENVIT",
+  "short_name": "ESSUNA CENVIT",
+  "description": "Simulador de examen ESSUNA sobre Gestión del Talento Humano, regímenes aplicables y seguridad laboral.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#102c54",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
